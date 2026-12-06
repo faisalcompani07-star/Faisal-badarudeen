@@ -1,0 +1,9 @@
+{
+  "name": "ദിനചര്യം · Daily Diary",
+  "short_name": "Dinacharyam",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#e6f4f1",
+  "theme_color": "#0f766e",
+  "description": "Liquid Glass diary with page flip, memory restore, Gmail backup & Word export."
+}

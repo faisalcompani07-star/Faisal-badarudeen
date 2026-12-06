@@ -1,0 +1,6 @@
+{
+  "name": "Dinacharyam",
+  "description": "Liquid Glass daily diary with 3D page flip, tasks & alarms, expenses, photo memories, Gmail backup, and Word export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

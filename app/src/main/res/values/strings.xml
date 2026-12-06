@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Dinacharyam</string>
+    <string name="app_subtitle">Liquid Glass · Page Flip · Backup &amp; Word</string>
+    <string name="notification_channel_name">Task Reminders</string>
+    <string name="notification_channel_desc">Alerts for scheduled diary tasks and reminders</string>
+    <string name="cd_popup_notification">Popup Notification</string>
+    <string name="cd_toggle_language">Switch Language</string>
+    <string name="cd_toggle_theme">Switch Light or Dark Theme</string>
+    <string name="cd_corner_peel">Flip to next diary page</string>
+    <string name="cd_diary_photo">Diary photo attachment</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_toggle_alarm">Toggle task alarm</string>
+</resources>
